@@ -1,55 +1,146 @@
-# BriefReady — Round 2
+# BriefReady
 
-**Clarity before work begins.** BriefReady turns a client's vague project request into a first-draft brief with the original request preserved, requirements grouped into three buckets, a suggested deliverables checklist, and follow-up questions.
+### From Client Chaos to Project Clarity.
 
-## Features
-- Paste a client request (up to 12,000 characters).
-- Preserve the original wording verbatim in a locked quote panel.
-- Rule-based first-pass classification into **Confirmed**, **Unclear**, and **Missing**.
-- Generate a suggested deliverables checklist for common project types.
-- Generate client clarification questions.
-- Remove generated or added deliverables and client questions.
-- Add deliverables and questions; tick checklist items.
-- Copy the complete brief or only the client questions.
-- Responsive layout for desktop and mobile.
+**Great projects don't start with guesswork. They start with clarity.**
 
-## Technology
-- HTML5 for structure.
-- CSS3 for styling and responsive layout.
-- Vanilla JavaScript for the rule-based analysis, generation, editing, and clipboard workflow.
-- No backend, login, database, paid API, or build step is required for this version.
+BriefReady transforms vague client messages into structured, actionable project briefs. It helps freelancers and creative teams understand project requirements, identify missing information, and ask the right questions before work begins.
 
-## Run locally
-1. Download and extract the project folder.
-2. Keep `index.html`, `style.css`, and `script.js` in the same folder.
-3. Double-click `index.html` to open it in Chrome, Edge, or Firefox.
-4. Click **Try an example**, then **Generate draft brief**.
+**Less confusion. Better communication. Clearer expectations.**
 
-For reliable clipboard access, test on an HTTPS deployment or a local development server. The app includes a fallback copy method for browsers that restrict clipboard access from local files.
+---
 
-## Deploy on Netlify (static site)
-1. Extract the ZIP on your computer.
-2. Open https://app.netlify.com/drop and sign in to the Netlify account where you want the site.
-3. Drag the **BriefReady_Round2_Final** folder (the folder containing `index.html`) onto the drop area.
-4. Wait for Netlify to publish it and copy the generated `*.netlify.app` URL.
-5. Open the live URL in an incognito/private window and test the workflow using `TESTING.md`.
+## The Problem
 
-There is no build command. `netlify.toml` sets the publish directory to the project root. Netlify's current guide confirms that a folder containing the HTML/CSS/JS site files can be deployed using Drop; the ZIP should be extracted first if you are dropping the archive.
+A client says:
 
-## Publish source code on GitHub
-1. Create a new repository named `BriefReady` at https://github.com/new.
-2. Choose Public if the competition requires judges to inspect the source; otherwise follow the competition's visibility rules.
-3. Upload the contents of this folder using **Add file → Upload files**, then commit the changes.
-4. Copy the repository URL for the competition submission.
-5. Optional: connect the GitHub repository to Netlify so future commits trigger deployments.
+"I need a modern website for my brand. Make it look premium, attract customers, and finish it quickly."
 
-Do not upload passwords, API keys, personal information, or private client requests to a public repository.
+But important details remain unanswered:
 
-## Known limitations
-- The classifier is a transparent keyword/phrase rule engine, not an AI model. It can miss synonyms and context.
-- Deliverables are suggestions, not confirmed client scope.
-- The app does not yet store drafts across browser sessions or connect to a backend.
-- Client approval is still needed for proposed scope, deadlines, budget, and other assumptions.
+- What does modern mean for this brand?
+- Who is the target audience?
+- What features are required?
+- What is the actual deadline?
+- What content will the client provide?
 
-## License
-For this competition project. Add a license only if the team/competition requires one.
+Unclear instructions can lead to misunderstandings, unnecessary revisions, and wasted time.
+
+**BriefReady turns vague requests into a clearer starting point.**
+
+## Key Features
+
+### 1. Requirement Classification
+Organises project information into three categories:
+
+- **Confirmed:** Requirements explicitly mentioned by the client.
+- **Unclear:** Details that need further clarification.
+- **Missing:** Important information not yet provided.
+
+### 2. Original Message Preservation
+Keeps the client's original request available for reference, so important context is not lost.
+
+### 3. Deliverables Checklist
+Creates an interactive checklist of suggested project deliverables, with options to edit, add, remove, and track tasks.
+
+### 4. Clarification Questions
+Generates relevant questions to help freelancers resolve uncertainties before starting a project.
+
+### 5. Context Recognition
+Identifies relevant information such as:
+
+- Business and industry categories
+- Target audiences
+- Design styles and preferences
+- Deadlines and dates
+- Brand colours
+
+### 6. Customisation
+Allows users to modify generated questions and deliverables according to their project requirements.
+
+### 7. Easy Sharing
+Makes it simple to copy the generated brief and clarification questions for further communication.
+
+## How It Works
+
+**Input → Analyse → Classify → Review → Share**
+
+1. Enter the client's original message.
+2. Generate a structured analysis.
+3. Review confirmed, unclear, and missing requirements.
+4. Customise the deliverables checklist and questions.
+5. Copy and share the resulting brief.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive interface |
+| JavaScript | Analysis logic and interactive features |
+
+## What Makes BriefReady Different?
+
+BriefReady focuses on clarity before execution.
+
+It uses a lightweight, rule-based analysis engine to organise information without requiring a backend or paid AI API. The generated brief is a first draft that users can review and customise before sharing.
+
+## Getting Started
+
+Getting BriefReady up and running locally takes just a few simple steps. No complex setup, dependencies, or installation required.
+
+### Prerequisites
+
+- A modern web browser (Chrome, Edge, Firefox, etc.).
+- Git installed on your system (optional, if downloading the repository directly).
+
+### Installation
+
+**Option 1: Clone the Repository**
+
+Open your terminal and run:
+
+```bash
+git clone https://github.com/ruchikasharma1107/BriefReady.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd BriefReady
+```
+
+**Option 2: Download the ZIP**
+
+1. Open the BriefReady GitHub repository.
+2. Click the **Code** button.
+3. Select **Download ZIP**.
+4. Extract the downloaded folder.
+
+### Run the Application
+
+1. Open the project folder.
+2. Locate `index.html`.
+3. Double-click the file to open it in your browser.
+4. BriefReady is ready to use!
+
+### Live Demo
+
+Try BriefReady directly in your browser:
+
+https://getbriefready.netlify.app/
+
+**No build commands, package installation, or backend configuration required.**
+
+## Future Scope
+
+- More advanced requirement recognition
+- Industry-specific brief generation
+- Enhanced customisation options
+- Collaboration and project workflow features
+
+---
+
+## BriefReady
+
+**Clarity isn't an extra step. It's where every great project begins.**
